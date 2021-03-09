@@ -1,0 +1,1 @@
+# TODO (see [Issue 6](https://github.com/airpartners/Android/issues/6)) or delete if we pursue another documentation strategy.
