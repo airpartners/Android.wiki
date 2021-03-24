@@ -1,0 +1,1 @@
+We can add up to 100 users to the internal testing system via the Play console at [https://play.google.com/console](https://play.google.com/console), then by clicking on "internal testing" on the sidebar. At this time, the emails of the users (the ones they use for google play) are needed for access.
